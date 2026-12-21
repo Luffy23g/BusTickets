@@ -1,0 +1,3 @@
+-keep class com.mhlengi.busticketscompose.ProfileDto { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
